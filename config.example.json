@@ -1,0 +1,13 @@
+{
+    "agent_command": [
+        "claude",
+        "-p"
+    ],
+    "daily_cap": 6,
+    "project_roots": [
+        "~/projects"
+    ],
+    "queue_path": "~/agent-queue",
+    "stop_file": "~/agent-bridge/STOP",
+    "timeout_seconds": 1800
+}
